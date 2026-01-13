@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess My Number!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div>
+            <button onclick="againFunction()" style="font-size: large;">Again!</button>
+        </div>
+        <div>
+            <h1>Guess My Number!</h1>
+            <div class="subtitle">(Between 1 and 20)</div>
+        </div>
+
+        <div class="question-mark">?</div>
+
+        <div class="input-section">
+            <input class="guessNumber" type="number" placeholder="Guess" min="1" max="20">
+            <button onclick="checkNumberFunction()">Check!</button>
+        </div>
+
+        <div class="status">
+            <p class="guess">🎯 Start guessing...</p>
+            <p class="score">🔴 Score: <span class="currentScore"></span></p>
+            <p class="highscore">🏆 Highscore: <span class="currentHighScore">0</span></p>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
